@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+/* Project 1 */
+.card {
+    width: 300px; 
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+    overflow: hidden; 
+    margin: 1rem;
+    background-color: #fff;
+}
+
+.card-image {
+    width: 100%;
+    height: auto; 
+    object-fit: cover; 
+}
+.card-content {
+    padding: 1rem;
+}
+
+.card-title {
+    margin-top: 0;
+    font-size: 1.25rem;
+}
+
+.card-text {
+    color: #555;
+    font-size: 0.9rem;
+}
+.card-button {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-top: 0.5rem;
+}
+
+/* Project 2 */
+.main-header {
+    width: 100%;
+    min-height: 10vh; 
+    background-color: #e63e00; 
+    color: white; 
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+    text-align: center;
+    padding: 20px; 
+    border: 1px solid;
+}
+
+.header-content {
+    max-width: 600px; 
+}
+.header-content h1 {
+    font-size: 2rem;
+}
+.header-content p {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+    margin-top: -20px;
+    color: #333;
+}
+.main-content{
+    text-align: center;
+    border: 1px solid white;
+    box-shadow: 0px 0px 1px 2px rgb(217, 212, 212);
+    margin: 10px;
+    padding: 25px;
+}
+.logo-placeholder img{
+    width: 80px;
+}
+.main-footer{
+    background-color: #000;
+    color: white;
+    padding: 2px;
+}
+
+/* Project 3 */
+.site-header {
+    background-color: #da6d06; 
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.site-header h1 {
+    margin: 0 0 10px;
+}
+.site-header nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 5px;
+}
+.site-header nav a:hover {
+    text-decoration: underline;
+}
+.main-content {
+    max-width: 800px;
+    margin: 20px auto; 
+    padding: 0 20px;
+}
+.blog-post {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 5px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+.blog-post h2 {
+    color: #007BFF;
+    margin-top: 0;
+}
+.post-meta {
+    font-size: 0.8rem;
+    color: #6c757d;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+.site-footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+    font-size: 0.9rem;
+}
+
+/* Project 4 */
+    
+.services-container {
+    max-width: 1200px;
+    margin: 0 auto; 
+    padding: 2rem 1rem;
+}
+.page-header {
+    text-align: center;
+    background-image: linear-gradient(to top, yellow,orange,blue);   
+}
+.page-header h1 {
+    font-size: 2rem;
+}
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); 
+    gap: 2rem; 
+}
+.service-card {
+    background-color: #fff;
+    padding: 2rem 1.5rem;
+    border-radius: 8px;
+    border: 1px solid white;
+    box-shadow: 0 4px 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+.service-card:hover {
+    transform: translateY(-5px); 
+}
+.service-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+.service-card h2 {
+    font-size: 1.5rem;
+    color: #007bff;
+    margin-bottom: 0.5rem;
+}
+.service-card p {
+    color: #555;
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+}
+.learn-more {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+/* Project 5 */
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #99c0ea;
+}
+.testimonials-section {
+    padding: 80px 0;
+}
+.section-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+.section-header h2 {
+    font-size: 2.5rem;
+    color: #1a1a1a;
+    margin-bottom: 10px;
+}
+.section-header p {
+    font-size: 1.1rem;
+    color: #666;
+}
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+.testimonial-card1 {
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid;
+    box-shadow: 0 2px 4px 4px rgba(62, 16, 16, 0.05);
+    display: flex;
+    flex-direction: column;
+    height: 50vh;
+    width: 80vw;
+    transition: transform 0.3s ease;
+    margin: 30px;
+}
+.testimonial-card2 {
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid;
+    box-shadow: 0 2px 4px 4px rgba(62, 16, 16, 0.05);
+    display: flex;
+    flex-direction: column;
+    height: 50vh;
+    width: 80vw;
+    transition: transform 0.3s ease;
+    margin: 20px;
+}
+.testimonial-card3 {
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid;
+    box-shadow: 0 2px 4px 4px rgba(62, 16, 16, 0.05);
+    display: flex;
+    flex-direction: column;
+    height: 50vh;
+    width: 80vw;
+    transition: transform 0.3s ease;
+}
+.testimonial-card:hover {
+    transform: translateY(-5px);
+}
+.rating {
+    margin-bottom: 15px;
+    font-size: 1rem;
+}
+blockquote {
+    font-size: 1.1rem;
+    font-style: italic;
+    color: #444;
+    margin-bottom: 20px;
+    flex-grow: 1; 
+}
+.customer-info {
+    display: flex;
+    align-items: center;
+    margin-top: -60px;
+}
+.customer-avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 15px;
+    object-fit: cover;
+}
+.customer-name {
+    font-weight: 600;
+    color: #1a1a1a;
+}
+.customer-title {
+    font-size: 0.9rem;
+    color: #888;
+}
+.section-cta {
+    text-align: center;
+    margin-top: 50px;
+}
+.cta-button {
+    display: inline-block;
+    background-color: #007BFF;
+    color: #fff;
+    padding: 15px 30px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+.cta-button:hover {
+    background-color: #0056b3;
+}
+@media (max-width: 768px) {
+    .section-header h2 {
+        font-size: 2rem;
+    }
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Project 6 */
+.team-section {
+    padding: 3rem 1rem;
+    background-color: #f4c2c2;
+    text-align: center;
+}
+
+.team-section h2 {
+    margin-bottom: 2rem;
+    font-size: 2.5rem;
+}
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); 
+    gap: 1.5rem;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+.team-member-card {
+    background: #e2f079;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+.team-member-card:hover {
+    transform: translateY(-5px);
+}
+.member-photo {
+    width: 100%;
+    height: 250px;
+    object-fit: cover; 
+}
+.member-info {
+    padding: 1rem;
+}
+.member-info h3 {
+    margin: 0 0 0.25rem 0;
+    font-size: 1.25rem;
+}
+.member-title {
+    color: #007bff;
+    font-size: 0.9rem;
+    margin: 0 0 1rem 0;
+}
+.social-links a {
+    color: #555;
+    text-decoration: none;
+    margin: 0 0.5rem;
+    font-size: 1.1rem;
+}
+.social-links a:hover {
+    color: #000;
+}
+
+/* Project 7 */
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+.about-us-section {
+    padding: 80px 0;
+    background-color: #f9f9f9;
+}
+.about-content {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap; 
+    align-items: center;
+}
+.company-info, .mission-statement {
+    flex: 1; 
+    min-width: 300px; 
+}
+.company-info h1 {
+    font-size: 2.5rem;
+    color: #1a1a1a;
+    margin-bottom: 20px;
+    border-left: 5px solid #007BFF;
+    padding-left: 15px;
+}
+.company-info p {
+    margin-bottom: 15px;
+    color: #555;
+}
+.mission-statement {
+    background-color: #007BFF;
+    color: #fff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 123, 255, 0.2);
+}
+.mission-statement h2 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #fff;
+    padding-bottom: 10px;
+}
+.mission-statement p {
+    font-size: 1.1rem;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+.mission-statement strong {
+    font-weight: 700;
+}
+.core-value {
+    border-top: 1px solid rgba(255, 255, 255, 0.5);
+    padding-top: 15px;
+    font-size: 0.9rem;
+}
+.cta-button {
+    display: inline-block;
+    background-color: #ff5733;
+    color: #fff;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+.cta-button:hover {
+    background-color: #e04e2c;
+}
+
+/* Project 8 */
+.table-container {
+    overflow-x: auto; 
+    max-width: 100%;
+    margin: 1rem 0;
+}
+table {
+    width: 100%;
+    border-collapse: collapse; 
+    margin: 0 auto;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+th, td {
+    padding: 12px 15px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+th:first-child, td:first-child {
+    text-align: left;
+    font-weight: bold;
+    color: #333;
+}
+thead th {
+    background-color: #007bff;
+    color: white;
+    font-weight: bold;
+    border-bottom: none;
+}
+tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+.highlight-col {
+    background-color: #e6f2ff; 
+}
+.cta-button {
+    display: inline-block;
+    padding: 8px 12px;
+    background-color: #ff7a59;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+     font-size: 0.9rem;
+}
+@media (max-width: 600px) {
+    table {
+        min-width: 500px; 
+    }
+}
+
+
+    </style>
+</head>
+<body>
+    
+     project - 1 
+
+<div class="card">
+    <img src="maldives.jpg" alt="Beautiful Island" class="card-image">
+    <div class="card-content">
+        <h2 class="card-title">Maldives</h2>
+        <p class="card-text">Experience pristine turquoise waters and unparalleled relaxation in a private villa.</p>
+        <a href="#" class="card-button">Learn More</a>
+    </div>
+</div>
+
+
+    project - 2
+    <header class="main-header">
+        <div class="header-content">
+            <h1>Welcome to Our Landing Page</h1>
+            <p>Discover amazing features and services</p>
+        </div>
+    </header>
+    <main class="main-content">
+        <div class="content-box">
+            <div class="logo-placeholder">
+                <img src="vts logo.jpg" alt="vts">
+            </div>
+            <h2>Why Choose Us?</h2>
+            <p>We provide high-quality services to help you grow your business</p>
+        </div>
+    </main>
+    <footer class="main-footer">
+        <p>&copy; 2025 Vetri Technology Solutions. All rights reserved.</p>
+    </footer>
+
+
+    project - 3
+   
+    <header class="site-header">
+        <h1>My Awesome Blog</h1>
+        <nav>
+            <a href="#home">Home</a> | 
+            <a href="#about">About</a> |
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <main class="main-content">
+        <article class="blog-post">
+            <h2>First Day of Blogging</h2>
+            <p class="post-meta">Posted on November 25, 2025 by John Doe</p>
+            <p>
+                Welcome to the new blog! This is the first post in what I hope will be a long and informative journey. 
+                Stay tuned for more updates, tips, and insights on web development and design.
+            </p>
+            <a href="#">Read More &rarr;</a>
+        </article>
+        <article class="blog-post">
+            <h2>CSS Layout Techniques</h2>
+            <p class="post-meta">Posted on November 28, 2025 by Jane Smith</p>
+            <p>
+                Today we dive into modern CSS layout techniques, focusing on Flexbox and Grid. These tools make responsive 
+                design easier and more powerful than ever before.
+            </p>
+            <a href="#">Read More &rarr;</a>
+        </article>
+    </main>
+    <footer class="site-footer">
+        <p>&copy; 2025 My Awesome Blog. All rights reserved.</p>
+    </footer>
+
+    project - 4
+
+    <div class="services-container">
+    <header class="page-header">
+        <h1>Our Professional Services</h1>
+        <p>We offer a range of solutions tailored to meet your business needs.</p>
+    </header>
+    <main class="services-grid">
+        <div class="service-card">
+            <div class="service-icon">💻</div>
+            <h2>Web Design</h2>
+            <p>Creating stunning, responsive websites that convert visitors into customers.</p>
+            <a href="#" class="learn-more">Learn More</a>
+        </div>
+        <div class="service-card">
+             <div class="service-icon">📈</div>
+            <h2>SEO & Marketing</h2>
+            <p>Improving your visibility online and driving targeted traffic to your site.</p>
+            <a href="#" class="learn-more">Learn More</a>
+        </div>
+        <div class="service-card">
+             <div class="service-icon">📱</div>
+            <h2>App Development</h2>
+            <p>Building high-performance mobile applications for iOS and Android platforms.</p>
+            <a href="#" class="learn-more">Learn More</a>
+        </div>
+        </main>
+</div>
+
+   project - 5
+  
+   <section class="testimonials-section">
+        <div class="container">
+            <header class="section-header">
+                <h2>Trusted by thousands of happy customers</h2>
+                <p>Real results from people just like you who transformed their experience.</p>
+            </header>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card1">
+                    <div class="rating">⭐⭐⭐⭐⭐</div>
+                    <blockquote>
+                         "The strategic advice provided was game-changing. Our revenue increased by 30% in just three months!"
+                    </blockquote>
+                    <div class="customer-info">
+                        <img src="profile.png" alt="Sarah L. photo" class="customer-avatar">
+                        <div>
+                            <p class="customer-name">Sarah L.</p>
+                            <p class="customer-title">CEO, Apex Solutions</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card2">
+                    <div class="rating">⭐⭐⭐⭐⭐</div>
+                    <blockquote>
+                        "This software saved our team over 20 hours a week in manual data entry. It's incredibly intuitive and easy to use."
+                    </blockquote>
+                    <div class="customer-info">
+                        <img src="profile.png" alt="Mike D. photo" class="customer-avatar">
+                        <div>
+                            <p class="customer-name">Mike D.</p>
+                            <p class="customer-title">Project Manager, TechCorp</p>
+                        </div>
+                    </div>
+                </div>
+                 <div class="testimonial-card3">
+                    <div class="rating">⭐⭐⭐⭐⭐</div>
+                    <blockquote>
+                        "Exceptional customer support and an even better product. Highly recommend to anyone serious about growth and efficiency."
+                    </blockquote>
+                    <div class="customer-info">
+                        <img src="profile.png" alt="Jordan P. photo" class="customer-avatar">
+                        <div>
+                            <p class="customer-name">Jordan P.</p>
+                            <p class="customer-title">Small Business Owner</p>
+                        </div>
+                    </div>
+                </div>
+                 </div>
+
+            <div class="section-cta">
+                <a href="#signup" class="cta-button">Start Your Free Trial Today</a>
+            </div>
+        </div>
+    </section>
+
+project - 6
+   <section class="team-section">
+    <h2>Meet the Team</h2>
+    <div class="team-grid">
+        <div class="team-member-card">
+            <img src="profile.png" alt="Member Name 1" class="member-photo">
+            <div class="member-info">
+                <h3>Jane Doe</h3>
+                <p class="member-title">Lead Designer</p>
+                <div class="social-links">
+                    <a href="#">Twitter</a>
+                    <a href="#">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+       
+        <div class="team-member-card">
+            <img src="profile.png" alt="Member Name 2" class="member-photo">
+            <div class="member-info">
+                <h3>John Smith</h3>
+                <p class="member-title">Developer</p>
+                <div class="social-links">
+                    <a href="#">Twitter</a>
+                    <a href="#">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    </section>
+
+project- 7
+    <section class="about-us-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="company-info">
+                    <h1>About Our Company</h1>
+                    <p>
+                        Welcome to **Innovate Solutions Inc.**, a leader in providing cutting-edge technology services since 2010. We specialize in software development, cloud infrastructure management, and data analytics. Our team of experts is dedicated to helping businesses of all sizes unlock their full potential and navigate the digital landscape with confidence.
+                    </p>
+                    <p>
+                        Founded in Chennai, India, we have grown from a small startup to an international team serving clients across five continents. We believe in building lasting partnerships based on trust, transparency, and results.
+                    </p>
+                    <a href="#contact" class="cta-button">Get In Touch</a>
+                </div>
+                <div class="mission-statement">
+                    <h2>Our Mission</h2>
+                    <p>
+                        "Our mission is to **empower businesses** through innovative technology solutions, driving growth and efficiency while maintaining a commitment to **sustainability and social responsibility**."
+                    </p>
+                    <div class="core-value">
+                        <strong>Vision:</strong> To be the world's most reliable tech partner.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+   
+    project-8
+<div class="table-container">
+    <table>
+        <thead>
+            <tr>
+                <th>Features</th>
+                <th class="highlight-col">Basic Plan</th>
+                <th>Pro Plan</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Monthly Price</td>
+                <td class="highlight-col">$9/mo</td>
+                <td>$19/mo</td>
+         </tr>
+            <tr>
+                <td>Storage Space</td>
+                <td class="highlight-col">10GB</td>
+                <td>100GB</td>
+            </tr>
+            <tr>
+                <td>24/7 Support</td>
+                <td class="highlight-col">✅ Yes</td>
+                <td>✅ Yes</td>
+            </tr>
+            <tr>
+                <td>Advanced Analytics</td>
+                <td class="highlight-col">❌ No</td>
+                <td>✅ Yes</td>
+            </tr>
+            <tr>
+                <td>Call-to-Action</td>
+                <td class="highlight-col"><a href="#" class="cta-button">Select Basic</a></td>
+                <td><a href="#" class="cta-button">Select Pro</a></td>
+            </tr>
+        </tbody>
+    </table>
+</div>        
+
+</body>
+</html>
